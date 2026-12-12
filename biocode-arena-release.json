@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "fc3b8561547f38e36d0cd6c1031df45132a1e9d1b77143c44a69dbeeb27c3d38",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T121034340600_variantcalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-5.6-luna",
+    "prompt_sha256": "345a1be1bf33fc21e6970ba22afaae8d1afb16f034381943d13160e8bc310f74",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "MosaicPileup"
+}
